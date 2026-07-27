@@ -12,82 +12,84 @@
     <title>Montana</title>
 </head>
 <body>
-    <nav class="navbar navbar-expand-sm p-3 z-3" style="background-color:black;">
-        <div class="container-fluid" style="max-width: 1330px;">
-
-            <a class="navbar-brand text-light d-grid text-center order-2" href="index.html">
-                <p class="logo-M w-50 border border-1 mx-auto">M</p>
-                <span>Montana</span>
-                <span class="w3-opacity-min text-uppercase">resort</span>
-            </a>
-
-            <button class="navbar-toggler border-0 p-0 order-1" type="button" data-bs-toggle="collapse"
-                data-bs-target="#hamburgerMenu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <!-- Desktop Menu -->
-            <div class="collapse navbar-collapse flex-grow-0 order-last order-sm-1" id="hamburgerMenu">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link text-light position-relative custom-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-light position-relative custom-link" href="room.html">Rooms</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-light position-relative custom-link" href="about.html">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-light position-relative custom-link" href="contact.html">Contact</a>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="right-links d-flex justify-content-end gap-3 order-3">
-                <div class="social d-none d-sm-flex">
-                    <a href="https://sv-se.facebook.com/"><i class="fa fa-facebook text-light p-1 px-2 fs-5"
-                            aria-hidden="true"></i></a>
-                    <a href="https://twitter.com/"><i class="fa fa-twitter text-light p-1 px-2 fs-5"
-                            aria-hidden="true"></i></a>
-                    <a href="https://www.instagram.com/"><i class="fa fa-instagram text-light p-1 px-2 fs-5"
-                            aria-hidden="true"></i></a>
+    <header class="container-fluid top px-0 mx-0">
+        <div id="carousel-img" class="carousel slide top" data-bs-ride="carousel">
+            <!-- The slideshow/carousel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active position-relative">
+                    <img src="https://preview.colorlib.com/theme/montana/img/banner/banner.png.webp" alt="Chicago">
+                    <div class="carousel-info position-absolute text-center text-light">
+                        <h1>Montana Resort</h1>
+                        <p>Unlock to enjoy the view of Martine</p>
+                    </div>
                 </div>
-                <div class="book">
-                    <button class="btn">Book A Room </button>
+                <div class="carousel-item position-relative">
+                    <img src="https://preview.colorlib.com/theme/montana/img/banner/banner2.png.webp" alt="Los Angeles"
+                        class="d-block">
+                    <div class="carousel-info position-absolute text-center text-light">
+                        <h1>Life is Beautiful</h1>
+                        <p>Unlock to enjoy the view of Martine</p>
+                    </div>
                 </div>
+                <!-- Left and right controls/icons -->
+                <button class="carousel-control-prev h-25" type="button" data-bs-target="#carousel-img"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next h-25" type="button" data-bs-target="#carousel-img"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
             </div>
         </div>
-    </nav>
-    <div id="carousel-img" class="carousel slide top" data-bs-ride="carousel">
-        <!-- The slideshow/carousel -->
-        <div class="carousel-inner">
-            <div class="carousel-item active position-relative">
-                <img src="https://preview.colorlib.com/theme/montana/img/banner/banner.png.webp" alt="Chicago">
-                <div class="carousel-info position-absolute text-center text-light">
-                    <h1>Montana Resort</h1>
-                    <p>Unlock to enjoy the view of Martine</p>
+        <nav class="navbar navbar-expand-sm p-3 z-3 position-absolute top-0 start-0 w-100" style="background-color:transparent;">
+            <div class="container-fluid" style="max-width: 1330px;">
+    
+                <a class="navbar-brand text-light d-grid text-center order-2" style="line-height: 1;" href="index.html">
+                    <p class="logo-M w-50 border border-1 p-1 mx-auto">M</p>
+                    <span>Montana</span>
+                    <span class="w3-opacity-min text-uppercase">resort</span>
+                </a>
+    
+                <button class="navbar-toggler border-0 p-0 order-1" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#hamburgerMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+    
+                <!-- Desktop Menu -->
+                <div class="collapse navbar-collapse flex-grow-0 order-last order-sm-1" id="hamburgerMenu">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link text-light position-relative custom-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light position-relative custom-link" href="room.html">Rooms</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light position-relative custom-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light position-relative custom-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+    
+                <div class="right-links d-flex justify-content-end align-items-center gap-3 order-3">
+                    <div class="social d-none d-sm-flex">
+                        <a href="https://sv-se.facebook.com/"><i class="fa fa-facebook text-light p-1 px-2 fs-6"
+                                aria-hidden="true"></i></a>
+                        <a href="https://twitter.com/"><i class="fa fa-twitter text-light p-1 px-2 fs-6"
+                                aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fa fa-instagram text-light p-1 px-2 fs-6"
+                                aria-hidden="true"></i></a>
+                    </div>
+                    <div class="book">
+                        <button class="btn">Book A Room </button>
+                    </div>
                 </div>
             </div>
-            <div class="carousel-item position-relative">
-                <img src="https://preview.colorlib.com/theme/montana/img/banner/banner2.png.webp" alt="Los Angeles"
-                    class="d-block">
-                <div class="carousel-info position-absolute text-center text-light">
-                    <h1>Life is Beautiful</h1>
-                    <p>Unlock to enjoy the view of Martine</p>
-                </div>
-            </div>
-            <!-- Left and right controls/icons -->
-            <button class="carousel-control-prev h-25" type="button" data-bs-target="#carousel-img"
-                data-bs-slide="prev">
-                <span class="carousel-control-prev-icon"></span>
-            </button>
-            <button class="carousel-control-next h-25" type="button" data-bs-target="#carousel-img"
-                data-bs-slide="next">
-                <span class="carousel-control-next-icon"></span>
-            </button>
-        </div>
-    </div>
+        </nav>
+    </header>
     <div class="container" id="second-container">
         <div class="row" id="second-row">
             <div class="col-md-6 col-sm-12 left" id="second-col">
